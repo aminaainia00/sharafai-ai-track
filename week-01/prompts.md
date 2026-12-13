@@ -119,8 +119,9 @@ employees = [
 ]
 ```
 
-Before                |  after 
-only one class        |  abstract class and inherent 
-without RSP           |  with RSP 
-without polymorphism  |  with polymorphism 
-no OCP                | OCP
+|Before                |  after                        |
+|----------------------|-------------------------------|
+|only one class        |  abstract class and inherent  |
+|without RSP           |  with RSP                     |
+|without polymorphism  |  with polymorphism            |
+|no OCP                |  OCP                          |
