@@ -125,3 +125,74 @@ employees = [
 |without RSP           |  with RSP                     |
 |without polymorphism  |  with polymorphism            |
 |no OCP                |  OCP                          |
+# _____________________________________________________________________________________________________________
+# prompt 1
+```Python
+def two_sum(nums, target):
+    for i in range(len(nums)):
+        for j in range(i + 1, len(nums)):
+            if nums[i] + nums[j] == target:
+                return [i, j]
+    return None
+
+print(two_sum([2, 7, 11, 15], 9))  # [0, 1]
+```
+speed up this code
+
+```
+
+def two_sum(nums, target):
+    seen = {}
+
+    for i in range(len(nums)):
+        needed = target - nums[i]
+
+        if needed in seen:
+            return [seen[needed], i]
+
+        seen[nums[i]] = i
+
+    return None
+
+
+print(two_sum([2, 7, 11, 15], 9))
+# [0, 1]
+```
+# prompt 2
+```Python
+def two_sum(nums, target):
+    for i in range(len(nums)):
+        for j in range(i + 1, len(nums)):
+            if nums[i] + nums[j] == target:
+                return [i, j]
+    return None
+
+print(two_sum([2, 7, 11, 15], 9))  # [0, 1]
+```
+you are problem solver 
+i need this code with copmlexity o(N)
+use hash map 
+special cases empty list ,no solution ,negative numbers, repetition of the same number
+```Python
+
+def two_sum(nums, target):
+    seen = {}
+
+    for i, num in enumerate(nums):
+        complement = target - num
+
+        if complement in seen:
+            return [seen[complement], i]
+
+        seen[num] = i
+
+    return None
+
+
+print(two_sum([2, 7, 11, 15], 9))       # [0, 1]
+print(two_sum([], 9))                   # None
+print(two_sum([1, 2, 3], 10))           # None
+print(two_sum([-3, 4, 5], 2))           # [0, 2]
+print(two_sum([3, 3], 6))               # [0, 1]
+print(two_sum([1, 5, 7, 2], 7))         # [0, 3]
+```
