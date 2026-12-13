@@ -139,7 +139,7 @@ print(two_sum([2, 7, 11, 15], 9))  # [0, 1]
 ```
 speed up this code
 
-```
+```Python
 
 def two_sum(nums, target):
     seen = {}
