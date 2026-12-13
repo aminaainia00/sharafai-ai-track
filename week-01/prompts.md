@@ -125,8 +125,8 @@ employees = [
 |without RSP           |  with RSP                     |
 |without polymorphism  |  with polymorphism            |
 |no OCP                |  OCP                          |
-# _____________________________________________________________________________________________________________
-# prompt 1
+### _____________________________________________________________________________________________________________
+## prompt 1
 ```Python
 def two_sum(nums, target):
     for i in range(len(nums)):
@@ -158,7 +158,7 @@ def two_sum(nums, target):
 print(two_sum([2, 7, 11, 15], 9))
 # [0, 1]
 ```
-# prompt 2
+## prompt 2
 ```Python
 def two_sum(nums, target):
     for i in range(len(nums)):
