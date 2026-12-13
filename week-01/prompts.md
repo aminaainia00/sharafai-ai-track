@@ -1,6 +1,7 @@
 # Week 01 - AI Prompts
 
 ## Prompt 1
+``` Python
 emp_names = ["Ahmad", "Sarah", "Omar"]
 emp_types = ["FullTime", "PartTime", "FullTime"]
 emp_hours = [160, 80, 150]
@@ -14,9 +15,9 @@ def calc_salaries():
 
 calc_salaries()
 
-
+```
 i need this code with OOP
-
+```Python
 class Employee:
     def __init__(self, name, emp_type, hours):
         self.name = name
@@ -40,9 +41,9 @@ emp1.display_salary()
 emp2.display_salary()
 emp3.display_salary()
 
-
+```
 ## Prompt 2
-
+```Python
 emp_names = ["Ahmad", "Sarah", "Omar"]
 emp_types = ["FullTime", "PartTime", "FullTime"]
 emp_hours = [160, 80, 150]
@@ -55,11 +56,13 @@ def calc_salaries():
             print(emp_names[i], emp_hours[i] * 20)
 
 calc_salaries()
+```
 you are a software engineer who work with Python
 I would like you to convert this code into OOP code 
 Please apply the single responsibility principle and use inheritance ,abstract class ,polymorphism to calculate salary 
 add a new employee type without modifying the code
 
+``` Python
 from abc import ABC, abstractmethod
 
 
@@ -101,9 +104,9 @@ employees = [
 #Generate Salary Report
 report = SalaryReport(employees)
 report.print_salaries()
-
+```
 to add
-
+```Python
 class ContractEmployee(Employee):
     def calculate_salary(self):
         return self.hours * 30
@@ -114,7 +117,7 @@ employees = [
     FullTimeEmployee("Omar", 150),
     ContractEmployee("Ali", 100)
 ]
-
+```
 
 Before                |  after 
 only one class        |  abstract class and inherent 
